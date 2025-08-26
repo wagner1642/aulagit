@@ -1,0 +1,5 @@
+1 - Cachorro
+2 - Gato
+3 - Papagaio
+4 - Furão
+5 - Periquito
